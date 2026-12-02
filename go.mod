@@ -1,6 +1,6 @@
 module github.com/bed787/golang-homework
 
-go 1.27.1
+go 1.26.4
 
 require (
 	github.com/swaggo/files/v2 v2.0.0
